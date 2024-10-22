@@ -15,6 +15,7 @@ Saved Stories | Stores stories that users have chosen to save for future referen
 ![cb4bc07e-377a-4286-8438-40052e36381e](https://github.com/user-attachments/assets/3f2a64b2-86c2-4da7-ab31-b1fdbeffe69d)
 <hr><h1>Visionary Tales: User Flow</h1><ol><li><p><strong>Upload Image</strong></p><ul><li>User uploads an image via the drag-and-drop interface or file upload button.</li></ul></li><li><p><strong>Image Analysis</strong></p><ul><li>The uploaded image is analyzed using Google Vision API, generating labels, scenes, and emotions.</li></ul></li><li><p><strong>Story Generation</strong></p><ul><li>Based on the analysis results, the system generates a personalized narrative incorporating the user’s image.</li></ul></li><li><p><strong>Save and Share</strong></p><ul><li>Users can save the generated story for future reference and share it with others.</li></ul></li><li><p><strong>Manage Stories</strong></p><ul><li>Users can access saved stories and images through their profile dashboard, with options to edit or delete.</li></ul></li></ol><hr><h1>Conclusion</h1><p>Visionary Tales transforms simple image uploads into rich, personalized narratives. 
 
-![cb4bc07e-377a-4286-8438-40052e36381e](https://github.com/user-attachments/assets/3f2a64b2-86c2-4da7-ab31-b1fdbeffe69d)
+![b258dd9b-7082-4bf7-882c-84810e595761](https://github.com/user-attachments/assets/bd088406-5295-47d4-b9a9-c1bedda62c80)
+
 
 Leveraging Google Vision API and intuitive design, users can relive their memories through compelling stories. With an engaging interface, reliable backend, and thoughtful features, Visionary Tales offers a seamless and interactive storytelling experience.</p>
